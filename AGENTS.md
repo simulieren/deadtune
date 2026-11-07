@@ -111,3 +111,17 @@ These cost real debugging. Don't relearn them.
 - **Records folder.** The backup store and every addon, HUD, guard and practice record live in `backup::records_dir(data_dir)` (`<data>/backups`); presets, profiles, snapshots and bench history live in the data dir itself. The CLI once read records from the data dir and saw nothing the GUI wrote.
 - **eframe features** are minimal on purpose: `glow`, `links` (hyperlinks don't open without it), `x11`, `wayland`.
 - **Licensing.** The repo is public, GPL-3.0. Don't add code under non-free licences (DL-FOV-Fixer, PolyForm Noncommercial, was removed for this reason).
+
+## Shipping
+
+Personal project. These rules replace the global "ask before commit, push or PR" defaults.
+
+- Base branch: `main`. Commit straight to `main` in small steps and push without asking, once
+  the checks pass locally. For a large or risky change, use a branch and open a PR without
+  asking instead; don't merge it, Simon merges.
+- PR media: before/after screenshots when the UI changed, none otherwise. Don't ask.
+- "hold" or "check first" means: stop before the next push or PR and wait.
+- Don't stop to ask which option to take. Pick your recommended one, note it (in the PR body
+  under "Decisions", or in the commit message), and go on. Stop and ask only before: deleting
+  or dropping data, a release or package publish, a manual production deploy, spending money,
+  or sending email or messages to anyone.
